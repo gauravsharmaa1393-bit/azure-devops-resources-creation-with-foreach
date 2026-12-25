@@ -1,0 +1,10 @@
+variable "resource_groups" {}
+variable "local" {}
+variable "vnets" {}
+variable "subnets" {}
+variable "nics" {}
+variable "nsgs" {}
+variable "nsg_rules" {}
+variable "vms" {}
+variable "public_ips" {}
+variable "admin_password" {}
