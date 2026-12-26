@@ -118,6 +118,6 @@ resource "azurerm_linux_virtual_machine" "vm" {
     azurerm_network_security_rule.allow_web
   ]
 }
-output "azurerm_linux_virtual_machine" {
-  value = azurerm_public_ip.pip
+output "vm_public_ip" {
+  value = azurerm_linux_virtual_machine.vm["vm1"].public_ip_address
 }
